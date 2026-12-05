@@ -1,0 +1,6 @@
+[submodule "mutrose-vscode-experiment-b"]
+	path = mutrose-vscode-experiment-b
+	url = https://github.com/CPeluti/mutrose-vscode-experiment-b.git
+[submodule "mutrose-vscode-experiment-a"]
+	path = mutrose-vscode-experiment-a
+	url = https://github.com/CPeluti/mutrose-vscode-experiment-a.git
